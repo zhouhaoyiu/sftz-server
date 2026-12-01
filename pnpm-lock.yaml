@@ -40,8 +40,8 @@ importers:
         specifier: ^3.20.24
         version: 3.20.24
       '@midwayjs/info':
-        specifier: ^4.2.6
-        version: 4.2.6
+        specifier: ^4.2.7
+        version: 4.2.7
       '@midwayjs/koa':
         specifier: ^4.2.7
         version: 4.2.7(supports-color@10.2.2)
@@ -458,8 +458,8 @@ packages:
     resolution: {integrity: sha512-Iza8wOevZSBHvvMDHUp9/hTDfdlOBu/BTcqPzN3kaHxxBKYCcQW1QGuKk1Q9fQO2PsDVru1CTPn4zB0w7uQnLQ==}
     engines: {node: '>=20'}
 
-  '@midwayjs/info@4.2.6':
-    resolution: {integrity: sha512-yuVk2EX2xf6PG4PpY0lJDijd1YI+xSb8L8s1DqBXqaA/oppUE1vJ9kZPRt0i1OrNp4AtV8knrTvWG4hGfJgN9w==}
+  '@midwayjs/info@4.2.7':
+    resolution: {integrity: sha512-WuGfjZu/+WEenOcqdsn/iyjs7BHrw5dPMNEfUje82R/C53GN3cevjLnYQAABxrRTViV9eF2HYWKNCz/GqIIxbw==}
     engines: {node: '>=20'}
 
   '@midwayjs/koa@4.2.7':
@@ -3064,7 +3064,7 @@ snapshots:
     dependencies:
       picomatch: 2.3.2
 
-  '@midwayjs/info@4.2.6':
+  '@midwayjs/info@4.2.7':
     dependencies:
       picomatch: 2.3.2
 
