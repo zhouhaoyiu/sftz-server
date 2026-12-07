@@ -14,7 +14,7 @@
     "@midwayjs/sequelize": "^4.2.7",
     "@midwayjs/validate": "^4.2.7",
     "mysql": "^2.18.1",
-    "mysql2": "^3.24.6",
+    "mysql2": "^3.26.1",
     "sequelize": "^6.37.8",
     "sequelize-typescript": "^2.1.6"
   },
