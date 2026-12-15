@@ -1,5 +1,5 @@
 catalog:
-  '@types/koa': 3.0.4
+  '@types/koa': 3.0.6
 
 overrides:
   '@types/koa': 'catalog:'
