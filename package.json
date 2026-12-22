@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@midwayjs/mock": "^4.2.7",
-    "@swc/core": "^1.16.30",
+    "@swc/core": "^1.16.31",
     "@swc/jest": "^0.2.39",
     "@types/jest": "^30.0.0",
     "@types/koa": "catalog:",
@@ -29,7 +29,7 @@
     "concurrently": "10.1.0",
     "cross-env": "^10.1.0",
     "jest": "^30.5.2",
-    "oxlint": "1.97.0",
+    "oxlint": "1.98.0",
     "typescript": "~7.0.2"
   },
   "engines": {
